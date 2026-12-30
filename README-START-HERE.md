@@ -17,13 +17,15 @@ Open `index.html` in your browser for a quick design preview (using the default 
 
 ## C. What is editable
 
-Church name, tagline, descriptions, leadership, address, phone, email, Sunday service, Bible study, **two prayer times**, livestream URL, secure giving URL, prayer request form URL, events, and gallery images/captions. Photos are uploaded through Pages CMS to `assets/uploads`.
+Church name, tagline, descriptions, leadership, address, phone, email, Sunday service, Bible study, Bible study Google Meet URL, **two prayer times**, Thursday prayer Google Meet URL, Plan Your Visit welcome message, optional service length / parking / dress notes, livestream URL, secure giving URL, prayer request form URL, events, and gallery images/captions. Photos are uploaded through Pages CMS to `assets/uploads`.
+
+Leave phone, parking, dress, and service length blank to hide those lines. The Livestream and Giving sections appear only after a full `https://` link is saved. Events appear after a real event title plus a date or description is saved. The gallery appears after at least one photograph is uploaded. Prayer Requests stays visible even while its form link is still coming soon.
 
 ## D. Important security notes
 
 - **Do not put a username/password into `index.html`**. Editing is authenticated through Pages CMS / GitHub. Use strong passwords and GitHub two-factor authentication.
 - The published website has no public admin form or password to guess. GitHub access permissions control editor access. Only invite trusted staff.
-- Only HTTPS livestream, giving, and prayer form links are accepted by the website. Giving must use a legitimate payment provider; **never collect card details directly in this static site**.
+- Only HTTPS livestream, giving, prayer form, and Google Meet links are accepted by the website. Giving must use a legitimate payment provider; **never collect card details directly in this static site**.
 - Prayer request submissions are intentionally **not implemented** until you configure a privacy-conscious form provider. Avoid displaying private prayer requests or collecting sensitive health information publicly.
 - Gallery images and all text in this repository are PUBLIC. Only upload approved public photos, preferably with participant consent.
 - The hosted website reads updated `content/site.json` on each page load. A `file://` HTML preview shows starter content only, because browsers typically block local JSON fetches.
@@ -34,6 +36,7 @@ Church name, tagline, descriptions, leadership, address, phone, email, Sunday se
 - CMS missing: ensure `.pages.yml` is in GitHub repo root and Pages CMS is authorized for this repository.
 - Logo missing: ensure `assets/church-crest.png` exists in repository.
 - Photo missing: upload through Pages CMS; don't use personal computer file paths.
+- Livestream, Giving, Events, or Gallery missing: those sections stay hidden until they have a real https link, a real event, or an uploaded photo.
 - Download failing in ChatGPT: ask ChatGPT to paste the files directly, or use a GitHub-connected workflow.
 
 Links: https://pagescms.org/docs/quick-start/ | https://docs.netlify.com/ | https://github.com/
