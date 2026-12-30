@@ -42,6 +42,7 @@ content:
       - name: phone
         label: Phone number
         type: string
+        description: Leave blank to hide the phone line on the website.
       - name: email
         label: Contact email
         type: string
@@ -51,21 +52,46 @@ content:
       - name: bible_study
         label: Bible study time
         type: string
+      - name: bible_study_meet_url
+        label: Bible study Google Meet URL
+        type: string
+        description: Full https link, such as https://meet.google.com/unv-veec-wnb. Leave blank to hide the join button.
       - name: prayer_time_1
         label: Prayer time 1
         type: string
       - name: prayer_time_2
         label: Prayer time 2
         type: string
+      - name: prayer_meet_url
+        label: Thursday prayer Google Meet URL
+        type: string
+        description: Full https link, such as https://meet.google.com/ufk-nqmf-rgr. Leave blank to hide the join button.
+      - name: visit_intro
+        label: Plan Your Visit welcome message
+        type: text
+      - name: service_length
+        label: Service length
+        type: string
+        description: Optional. Hidden on the website while blank.
+      - name: parking_info
+        label: Parking details
+        type: string
+        description: Optional. Hidden on the website while blank.
+      - name: dress_code
+        label: Dress code
+        type: string
+        description: Optional. Hidden on the website while blank.
       - name: livestream_url
         label: Livestream URL (YouTube / Facebook)
         type: string
+        description: The Livestream section appears only when this is a full https URL.
       - name: livestream_note
         label: Livestream description
         type: text
       - name: giving_url
         label: Secure giving provider URL
         type: string
+        description: The Giving section appears only when this is a full https URL.
       - name: giving_note
         label: Giving description
         type: text
